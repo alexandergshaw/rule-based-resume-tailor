@@ -1,0 +1,67 @@
+[
+  {
+    "id": "mutual-react-library-frontend",
+    "role_id": "mutual",
+    "company": "Mutual of Omaha",
+    "target_category": "frontend",
+    "text": "Built reusable React and TypeScript component patterns that standardized enterprise UI development and improved delivery consistency.",
+    "skills": ["React", "TypeScript", "UI Architecture"],
+    "keywords": ["frontend", "component library", "design system", "enterprise"],
+    "metrics": ["delivery consistency"],
+    "seniority_level": "senior",
+    "priority": 8,
+    "allowed_sections": ["experience", "projects"]
+  },
+  {
+    "id": "mutual-web-vitals",
+    "role_id": "mutual",
+    "company": "Mutual of Omaha",
+    "target_category": "frontend",
+    "text": "Reduced median page load time by 31% by optimizing bundle strategy, route-level code splitting, and image delivery policies.",
+    "skills": ["React", "Performance", "Webpack"],
+    "keywords": ["performance", "web vitals", "optimization"],
+    "metrics": ["31% reduction in page load time"],
+    "seniority_level": "senior",
+    "priority": 7,
+    "allowed_sections": ["experience"]
+  },
+  {
+    "id": "mutual-testing-automation",
+    "role_id": "mutual",
+    "company": "Mutual of Omaha",
+    "target_category": "testing",
+    "text": "Expanded frontend quality gates with Jest and Playwright coverage that lowered escaped UI defects by 24% year over year.",
+    "skills": ["Jest", "Playwright", "CI/CD"],
+    "keywords": ["testing", "automation", "quality"],
+    "metrics": ["24% fewer escaped defects"],
+    "seniority_level": "senior",
+    "priority": 6,
+    "allowed_sections": ["experience"]
+  },
+  {
+    "id": "buildertrend-react-migration",
+    "role_id": "buildertrend",
+    "company": "Buildertrend",
+    "target_category": "frontend",
+    "text": "Migrated legacy jQuery screens to React modules, improving maintainability and enabling faster feature delivery for construction management teams.",
+    "skills": ["React", "JavaScript", "Migration"],
+    "keywords": ["frontend", "migration", "maintainability"],
+    "metrics": ["faster feature delivery"],
+    "seniority_level": "mid",
+    "priority": 7,
+    "allowed_sections": ["experience", "projects"]
+  },
+  {
+    "id": "buildertrend-api-collaboration",
+    "role_id": "buildertrend",
+    "company": "Buildertrend",
+    "target_category": "backend",
+    "text": "Partnered with backend teams to define REST API contracts, reducing front-back integration rework across two major releases.",
+    "skills": ["REST APIs", "Node.js", "Cross-functional Collaboration"],
+    "keywords": ["api", "collaboration", "delivery"],
+    "metrics": ["reduced rework"],
+    "seniority_level": "mid",
+    "priority": 5,
+    "allowed_sections": ["experience"]
+  }
+]

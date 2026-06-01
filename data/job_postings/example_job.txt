@@ -1,0 +1,20 @@
+Title: Senior Frontend Engineer
+Company: Acme Fintech
+
+We are hiring a Senior Frontend Engineer to build customer-facing web products with React and TypeScript.
+
+Required Qualifications
+- 5+ years building frontend applications with React.js and modern JavaScript/TypeScript.
+- Experience with design system and component library patterns.
+- Strong testing discipline with Jest or Playwright.
+- Ability to optimize performance and web vitals for high-traffic applications.
+
+Preferred Qualifications
+- Familiarity with Next.js and accessibility standards.
+- Experience partnering with backend teams to shape REST APIs.
+- Exposure to CI/CD pipelines in GitHub Actions.
+
+Responsibilities
+- Build and ship resilient user experiences.
+- Collaborate with design and backend teams.
+- Lead architecture decisions for scalable frontend systems.

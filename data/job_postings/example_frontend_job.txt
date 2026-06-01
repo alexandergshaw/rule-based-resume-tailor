@@ -1,0 +1,19 @@
+# Staff Frontend Engineer
+Company: Northstar Insurance
+
+Northstar Insurance is looking for a Staff Frontend Engineer to lead platform-level UI work.
+
+Required:
+- Deep React and TypeScript experience.
+- Proven success building component libraries and design systems.
+- Track record improving performance, bundle efficiency, and web vitals.
+- Hands-on frontend test automation with Jest and Playwright.
+
+Preferred:
+- Next.js, accessibility, and CI/CD in GitHub Actions.
+- Ability to mentor engineers and collaborate across product, design, and backend teams.
+
+What you will do:
+- Architect scalable frontend systems.
+- Build and deliver customer-facing features.
+- Collaborate and mentor across engineering teams.

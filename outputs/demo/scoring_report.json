@@ -1,0 +1,227 @@
+{
+  "job": {
+    "source_path": "data/job_postings/example_frontend_job.txt",
+    "text": "# Staff Frontend Engineer\nCompany: Northstar Insurance\n\nNorthstar Insurance is looking for a Staff Frontend Engineer to lead platform-level UI work.\n\nRequired:\n- Deep React and TypeScript experience.\n- Proven success building component libraries and design systems.\n- Track record improving performance, bundle efficiency, and web vitals.\n- Hands-on frontend test automation with Jest and Playwright.\n\nPreferred:\n- Next.js, accessibility, and CI/CD in GitHub Actions.\n- Ability to mentor engineers and collaborate across product, design, and backend teams.\n\nWhat you will do:\n- Architect scalable frontend systems.\n- Build and deliver customer-facing features.\n- Collaborate and mentor across engineering teams.",
+    "normalized_text": "# staff frontend engineer company northstar insurance northstar insurance is looking for a staff frontend engineer to lead platform level ui work. required deep react and typescript experience. proven success building component libraries and design systems. track record improving performance bundle efficiency and web vitals. hands on frontend test automation with jest and playwright. preferred next.js accessibility and ci cd in github actions. ability to mentor engineers and collaborate across product design and backend teams. what you will do architect scalable frontend systems. build and deliver customer facing features. collaborate and mentor across engineering teams.",
+    "title": "Staff Frontend Engineer",
+    "company": "Northstar Insurance"
+  },
+  "keywords": {
+    "required_skills": [
+      "Accessibility",
+      "Jest",
+      "Next.js",
+      "Performance",
+      "React",
+      "TypeScript"
+    ],
+    "preferred_skills": [],
+    "keywords": [
+      "frontend",
+      "collaborate",
+      "design",
+      "engineer",
+      "frontend engineer",
+      "insurance",
+      "mentor",
+      "northstar",
+      "northstar insurance",
+      "staff",
+      "staff frontend",
+      "systems",
+      "teams",
+      "ability",
+      "ability mentor",
+      "accessibility",
+      "accessibility ci",
+      "actions",
+      "actions ability",
+      "architect"
+    ],
+    "responsibility_terms": [
+      "architect",
+      "build",
+      "collaborate",
+      "deliver",
+      "design",
+      "lead",
+      "mentor"
+    ]
+  },
+  "scored_bullets": [
+    {
+      "bullet": {
+        "id": "mutual-react-library-frontend",
+        "role_id": "mutual",
+        "company": "Mutual of Omaha",
+        "target_category": "frontend",
+        "text": "Built reusable React and TypeScript component patterns that standardized enterprise UI development and improved delivery consistency.",
+        "skills": [
+          "React",
+          "TypeScript",
+          "UI Architecture"
+        ],
+        "keywords": [
+          "frontend",
+          "component library",
+          "design system",
+          "enterprise"
+        ],
+        "metrics": [
+          "delivery consistency"
+        ],
+        "seniority_level": "senior",
+        "priority": 8,
+        "allowed_sections": [
+          "experience",
+          "projects"
+        ]
+      },
+      "score": 17.9,
+      "explanation": [
+        "exact_skill_match=['React', 'TypeScript'] (+10.00)",
+        "keyword_match=['design system', 'frontend'] (+4.00)",
+        "category_match=frontend (+1.50)",
+        "priority_weight=8 (+2.40)"
+      ]
+    },
+    {
+      "bullet": {
+        "id": "mutual-web-vitals",
+        "role_id": "mutual",
+        "company": "Mutual of Omaha",
+        "target_category": "frontend",
+        "text": "Reduced median page load time by 31% by optimizing bundle strategy, route-level code splitting, and image delivery policies.",
+        "skills": [
+          "React",
+          "Performance",
+          "Webpack"
+        ],
+        "keywords": [
+          "performance",
+          "web vitals",
+          "optimization"
+        ],
+        "metrics": [
+          "31% reduction in page load time"
+        ],
+        "seniority_level": "senior",
+        "priority": 7,
+        "allowed_sections": [
+          "experience"
+        ]
+      },
+      "score": 17.6,
+      "explanation": [
+        "exact_skill_match=['Performance', 'React'] (+10.00)",
+        "keyword_match=['performance', 'web vitals'] (+4.00)",
+        "category_match=frontend (+1.50)",
+        "priority_weight=7 (+2.10)"
+      ]
+    },
+    {
+      "bullet": {
+        "id": "mutual-testing-automation",
+        "role_id": "mutual",
+        "company": "Mutual of Omaha",
+        "target_category": "testing",
+        "text": "Expanded frontend quality gates with Jest and Playwright coverage that lowered escaped UI defects by 24% year over year.",
+        "skills": [
+          "Jest",
+          "Playwright",
+          "CI/CD"
+        ],
+        "keywords": [
+          "testing",
+          "automation",
+          "quality"
+        ],
+        "metrics": [
+          "24% fewer escaped defects"
+        ],
+        "seniority_level": "senior",
+        "priority": 6,
+        "allowed_sections": [
+          "experience"
+        ]
+      },
+      "score": 16.3,
+      "explanation": [
+        "exact_skill_match=['Jest'] (+5.00)",
+        "alias_skill_match=['CI/CD', 'Playwright'] (+6.00)",
+        "keyword_match=['automation'] (+2.00)",
+        "category_match=testing (+1.50)",
+        "priority_weight=6 (+1.80)"
+      ]
+    },
+    {
+      "bullet": {
+        "id": "buildertrend-react-migration",
+        "role_id": "buildertrend",
+        "company": "Buildertrend",
+        "target_category": "frontend",
+        "text": "Migrated legacy jQuery screens to React modules, improving maintainability and enabling faster feature delivery for construction management teams.",
+        "skills": [
+          "React",
+          "JavaScript",
+          "Migration"
+        ],
+        "keywords": [
+          "frontend",
+          "migration",
+          "maintainability"
+        ],
+        "metrics": [
+          "faster feature delivery"
+        ],
+        "seniority_level": "mid",
+        "priority": 7,
+        "allowed_sections": [
+          "experience",
+          "projects"
+        ]
+      },
+      "score": 13.6,
+      "explanation": [
+        "exact_skill_match=['React'] (+5.00)",
+        "alias_skill_match=['JavaScript'] (+3.00)",
+        "keyword_match=['frontend'] (+2.00)",
+        "category_match=frontend (+1.50)",
+        "priority_weight=7 (+2.10)"
+      ]
+    },
+    {
+      "bullet": {
+        "id": "buildertrend-api-collaboration",
+        "role_id": "buildertrend",
+        "company": "Buildertrend",
+        "target_category": "backend",
+        "text": "Partnered with backend teams to define REST API contracts, reducing front-back integration rework across two major releases.",
+        "skills": [
+          "REST APIs",
+          "Node.js",
+          "Cross-functional Collaboration"
+        ],
+        "keywords": [
+          "api",
+          "collaboration",
+          "delivery"
+        ],
+        "metrics": [
+          "reduced rework"
+        ],
+        "seniority_level": "mid",
+        "priority": 5,
+        "allowed_sections": [
+          "experience"
+        ]
+      },
+      "score": 9.0,
+      "explanation": [
+        "alias_skill_match=['Node.js', 'REST APIs'] (+6.00)",
+        "category_match=backend (+1.50)",
+        "priority_weight=5 (+1.50)"
+      ]
+    }
+  ]
+}

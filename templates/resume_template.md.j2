@@ -1,0 +1,36 @@
+# {{ resume.profile_name }}
+
+{% for key, value in resume.contact.items() %}- **{{ key|capitalize }}**: {{ value }}
+{% endfor %}
+
+## Summary
+{{ resume.summary }}
+
+## Skills
+{% for category, skills in resume.skills.items() %}
+### {{ category }}
+{% for skill in skills %}- {{ skill }}
+{% endfor %}
+{% endfor %}
+
+## Experience
+{% for role in resume.experience %}
+### {{ role.title }} — {{ role.company }}
+{{ role.start_date }} - {{ role.end_date }}
+{% for bullet in role.bullets %}- {{ bullet.text }}
+{% endfor %}
+{% endfor %}
+
+## Projects
+{% for project in resume.projects %}
+### {{ project.name }}
+{{ project.description }}
+{% endfor %}
+
+## Education
+{% for edu in resume.education %}- {{ edu.degree }}, {{ edu.institution }} ({{ edu.year }})
+{% endfor %}
+
+## Certifications
+{% for cert in resume.certifications %}- {{ cert }}
+{% endfor %}
