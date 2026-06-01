@@ -1,0 +1,16 @@
+max_bullets_per_role: 3
+max_skills_per_category: 5
+scoring_weights:
+  exact_skill: 5.0
+  alias_skill: 3.0
+  keyword: 2.0
+  category: 1.5
+  priority: 0.3
+  seniority: 2.5
+fallback_behavior:
+  enabled: true
+  min_score_threshold: 6.0
+output_formats:
+  - md
+  - html
+  - docx

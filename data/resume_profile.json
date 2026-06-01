@@ -1,0 +1,64 @@
+{
+  "name": "Alex Shaw",
+  "contact": {
+    "email": "alex.shaw@example.com",
+    "phone": "(402) 555-0142",
+    "location": "Omaha, NE",
+    "linkedin": "linkedin.com/in/alexshaw",
+    "github": "github.com/alexandergshaw"
+  },
+  "summary_variants": [
+    "Senior frontend engineer with 9+ years shipping React and TypeScript applications, improving performance, and building maintainable UI platforms.",
+    "Product-minded software engineer who partners with design and backend teams to deliver reliable, accessible web experiences at scale.",
+    "Engineering lead focused on design systems, CI/CD quality gates, and measurable UX improvements for enterprise products."
+  ],
+  "skills": {
+    "frontend": ["React", "TypeScript", "Next.js", "Redux", "HTML", "CSS", "Accessibility"],
+    "backend": ["Node.js", "Python", "FastAPI", "REST APIs"],
+    "cloud": ["AWS", "Docker", "GitHub Actions"],
+    "testing": ["Jest", "Pytest", "Playwright", "Cypress"]
+  },
+  "experience": [
+    {
+      "role_id": "mutual",
+      "company": "Mutual of Omaha",
+      "title": "Senior Frontend Engineer",
+      "start_date": "2020-03",
+      "end_date": "Present",
+      "location": "Omaha, NE"
+    },
+    {
+      "role_id": "buildertrend",
+      "company": "Buildertrend",
+      "title": "Software Engineer II",
+      "start_date": "2017-06",
+      "end_date": "2020-02",
+      "location": "Omaha, NE"
+    }
+  ],
+  "projects": [
+    {
+      "id": "design-system-migration",
+      "name": "Enterprise Design System Migration",
+      "description": "Migrated three customer portals to a shared design system with React and TypeScript components.",
+      "skills": ["React", "TypeScript", "Design System", "Accessibility"]
+    },
+    {
+      "id": "release-observability",
+      "name": "Frontend Release Observability",
+      "description": "Added deployment health dashboards and alerting for client-side errors to reduce MTTR.",
+      "skills": ["GitHub Actions", "JavaScript", "Observability"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Nebraska Omaha",
+      "degree": "B.S. in Computer Science",
+      "year": "2017"
+    }
+  ],
+  "certifications": [
+    "AWS Certified Cloud Practitioner",
+    "Professional Scrum Master I"
+  ]
+}

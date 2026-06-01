@@ -1,0 +1,54 @@
+{
+  "React": {
+    "aliases": ["React.js", "ReactJS"],
+    "category": "frontend"
+  },
+  "TypeScript": {
+    "aliases": ["TS"],
+    "category": "programming"
+  },
+  "Next.js": {
+    "aliases": ["NextJS"],
+    "category": "frontend"
+  },
+  "JavaScript": {
+    "aliases": ["JS", "ECMAScript"],
+    "category": "programming"
+  },
+  "Node.js": {
+    "aliases": ["Node", "NodeJS"],
+    "category": "backend"
+  },
+  "REST APIs": {
+    "aliases": ["REST", "API design"],
+    "category": "backend"
+  },
+  "Jest": {
+    "aliases": [],
+    "category": "testing"
+  },
+  "Playwright": {
+    "aliases": [],
+    "category": "testing"
+  },
+  "CI/CD": {
+    "aliases": ["continuous integration", "continuous delivery"],
+    "category": "devops"
+  },
+  "Accessibility": {
+    "aliases": ["a11y"],
+    "category": "frontend"
+  },
+  "Design System": {
+    "aliases": ["component library"],
+    "category": "frontend"
+  },
+  "Performance": {
+    "aliases": ["web vitals"],
+    "category": "frontend"
+  },
+  "AWS": {
+    "aliases": ["Amazon Web Services"],
+    "category": "cloud"
+  }
+}

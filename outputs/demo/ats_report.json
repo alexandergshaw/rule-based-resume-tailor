@@ -1,0 +1,24 @@
+{
+  "matched_skills": [
+    "Accessibility",
+    "Jest",
+    "Next.js",
+    "React",
+    "TypeScript"
+  ],
+  "missing_skills": [
+    "Performance"
+  ],
+  "keyword_coverage_percentage": 40.0,
+  "section_completeness": {
+    "summary": true,
+    "skills": true,
+    "experience": true,
+    "education": true
+  },
+  "overall_score": 63.33,
+  "warnings": [
+    "Missing skills: Performance",
+    "Keyword coverage below 50%"
+  ]
+}
